@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.db
+*.sqlite
+*.wav
+*.log
+data/conversations.db
+data/conversations.db-journal
+data/recordings/
+data/voice_recordings/
+data/logs/
+models/
